@@ -1,7 +1,7 @@
 ---
 name: Adicionar nova vaga
 about: Siga todas as instruções do template antes de abrir a vaga. VAGAS FORA DO TEMPLATE SERÃO EXCLUÍDAS.
-title: "[Cidade] UX Designer na Nome da Empresa"
+title: "[Cidade] UI/UX Designer na Nome da Empresa"
 
 ---
 
@@ -14,7 +14,7 @@ Não faça distinção de gênero no título da vaga.
 Use: "UX Designer" ao invés de
 "Designer de Experiência de usuário" \o/
 
-# Exemplo: `[São Paulo] UX Designer na NOME DA EMPRESA`
+# Exemplo: `[São Paulo] UI/UX Designer na NOME DA EMPRESA`
 ==================================================
 -->
 
