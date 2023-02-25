@@ -1,5 +1,5 @@
-<h1 align="center">Vagas de Designers de User Experience de todo o Brasil</h1>
-<p align="center">🚀 Espaço para divulgação de vagas para Designers de UX via <i>issues</i> do Github.</p>
+<h1 align="center">Vagas Para UX Designers de todo o Brasil</h1>
+<p align="center">🚀 Espaço para divulgação de vagas para Designers de User Experience via <i>issues</i> do Github.</p>
 
 # (Somente vagas de UX Designer)
 
