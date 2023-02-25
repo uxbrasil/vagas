@@ -1,7 +1,7 @@
 <h1 align="center">Vagas Para UI/UX Designers de todo o Brasil</h1>
 <p align="center">🚀 Espaço para divulgação de vagas para Designers de User interface ou User Experience via <i>issues</i> do Github.</p>
 
-# (Somente vagas de UX Designer)
+# (Somente vagas de UI ou UX Designer)
 
  * Vagas disponíveis em https://github.com/uxbrasil/vagas/issues
 
