@@ -1,5 +1,5 @@
-<h1 align="center">Vagas Para UX Designers de todo o Brasil</h1>
-<p align="center">🚀 Espaço para divulgação de vagas para Designers de User Experience via <i>issues</i> do Github.</p>
+<h1 align="center">Vagas Para UI/UX Designers de todo o Brasil</h1>
+<p align="center">🚀 Espaço para divulgação de vagas para Designers de User interface ou User Experience via <i>issues</i> do Github.</p>
 
 # (Somente vagas de UX Designer)
 
@@ -9,7 +9,7 @@
 
 1. Abra uma **issue** e, no titulo desta _issue_, coloque o nome da cidade entre colchetes seguido do nome da vaga e nome da empresa.
 
-Exemplo: `[São Paulo] UX Designer na [NOME DA EMPRESA]`
+Exemplo: `[São Paulo] UI/UX Designer na [NOME DA EMPRESA]`
 
 2. Informe quais _labels_ devemos adicionar, contendo o nível de experiência desejada e a forma de contração.
 
