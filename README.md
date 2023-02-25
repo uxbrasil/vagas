@@ -1,15 +1,15 @@
-<h1 align="center">Vagas de ChatBot Developers de todo o Brasil</h1>
-<p align="center">🚀 Espaço para divulgação de vagas para ChatBot Developers via <i>issues</i> do Github.</p>
+<h1 align="center">Vagas de Designers de User Experience de todo o Brasil</h1>
+<p align="center">🚀 Espaço para divulgação de vagas para Designers de UX via <i>issues</i> do Github.</p>
 
-# (Somente vagas de Chatbot)
+# (Somente vagas de UX Designer)
 
- * Vagas disponíveis em https://github.com/chatbotbr/vagas/issues
+ * Vagas disponíveis em https://github.com/uxbrasil/vagas/issues
 
 ### :office: Cadastrando uma vaga
 
 1. Abra uma **issue** e, no titulo desta _issue_, coloque o nome da cidade entre colchetes seguido do nome da vaga e nome da empresa.
 
-Exemplo: `[São Paulo] ChatBot Developer na [NOME DA EMPRESA]`
+Exemplo: `[São Paulo] UX Designer na [NOME DA EMPRESA]`
 
 2. Informe quais _labels_ devemos adicionar, contendo o nível de experiência desejada e a forma de contração.
 
@@ -38,7 +38,7 @@ Você pode receber atualizações das vagas no seu email ou via notificações d
 
 ### :octocat: Outros repositórios de vagas
 
-Esse repositório é específico para vagas de **ChatBot**.
+Esse repositório é específico para vagas de **UX Designer**.
 Existem vagas para muitas outras áreas nesse mercado sendo compartilhadas por outras comunidades, algumas pessoas
 da comunidade forkaram o repositório do FrontEndBR e criaram outras listas específicas
 para diferentes _stacks_ e estados do país. Confira abaixo as outras
@@ -79,4 +79,4 @@ listas onde você poderá postar sua vaga também:
 
 ## :copyright: Licença
 
-[MIT](/LICENSE) &copy; ChatBotBR
+[MIT](/LICENSE) &copy; UXBrasil
