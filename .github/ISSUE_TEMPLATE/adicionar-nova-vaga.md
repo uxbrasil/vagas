@@ -1,22 +1,20 @@
 ---
 name: Adicionar nova vaga
 about: Siga todas as instruções do template antes de abrir a vaga. VAGAS FORA DO TEMPLATE SERÃO EXCLUÍDAS.
-title: "[Cidade] ChatBot Developer na Nome da Empresa"
+title: "[Cidade] UX Designer na Nome da Empresa"
 
 ---
 
 <!--
 ==================================================
-POR FAVOR, SÓ POSTE SE A VAGA FOR PARA CHAT BOT DEVELOPER!
-
-!!! Temos 4 regras básicas: https://git.io/JMIBo !!!
+POR FAVOR, SÓ POSTE SE A VAGA FOR PARA Designer de Experiência de Usuário!
 
 Não faça distinção de gênero no título da vaga.
 
-Use: "ChatBot Developer" ao invés de
-"Desenvolvedor de Chat Bot" \o/
+Use: "UX Designer" ao invés de
+"Designer de Experiência de usuário" \o/
 
-# Exemplo: `[São Paulo] ChatBot Developer na NOME DA EMPRESA`
+# Exemplo: `[São Paulo] UX Designer na NOME DA EMPRESA`
 ==================================================
 -->
 
@@ -26,7 +24,7 @@ Exemplo: Aqui na Corporação ACME somos líderes em...
 
 ## Descrição da vaga
 
-Exemplo: Projeto XPTO em DialogFlow, Rocket.Chat, Telegram, etc.
+Exemplo: Projeto XPTO em Figma, Illustrator, Photoshop, etc.
 
 ## Local
 
@@ -36,14 +34,14 @@ Exemplo: Remoto ou Escritório, [ESTADO], [CIDADE], [BAIRRO]
 
 **Obrigatórios:**
 
-- 3 anos de experiência com Node
-- 2 anos de experiência com DialogFlow
-- 2 anos de experiência com mongodb e express
+- Graduação em Design, marketing, publicidade e propaganda
+- 2 anos de experiência com Figma, illustrator ou photoshop
+- 2 Conhecimentos de desenvolvimento web
 
 **Desejáveis:**
 
 - conhecimentos em JavaScript
-- conhecimentos em Python
+- conhecimentos em teoria de cores
 
 **Diferenciais:**
 
